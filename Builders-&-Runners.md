@@ -6,6 +6,7 @@ Please find below a list of builders and runners available on the platform:
 |------|-------------------|--------------------------------------------|-----------------------|
 |node-builder|A copy builder which also runs npm install|    node7.4    |         1.0           |
 |      |                   |                                            |                       |
+|python3-pip-builder      |  A copy builder which also runs pip install -r requirements.txt  |  Python 3.6  |
 |      |                   |                                            |                       |
 
 # Runners
