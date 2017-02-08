@@ -4,7 +4,7 @@ Please find below a list of builders and runners available on the platform:
 
 | Name | Short description | Environment (Language, requirements, etc.) | Latest version to use |
 |------|-------------------|--------------------------------------------|-----------------------|
-|      |                   |                                            |                       |
+|node-builder|A copy builder which also runs npm install|    node7.4    |         1.0           |
 |      |                   |                                            |                       |
 |      |                   |                                            |                       |
 
