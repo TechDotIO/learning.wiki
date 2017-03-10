@@ -7,5 +7,9 @@ Please find below a list of runners available on the platform:
 |golang-testing-runner|A Go unit test runner.|Go 1.8, works with the "testing" package|1.1.0-go-1.8|
 |node-npm-runner|||1.1.0-node-7.4|
 |mono-nuget-nunit-runner|||1.2.0-mono-4.8|
-|node-mocha-runner|A mocha unit test runner|node7.4 & latest mocha      |         1.0           |
-|      |                   |                                            |                       |
+|cmake-gcc-runner|||1.1.0-gcc-6.3|
+|c-check-runner|||1.1.0-gcc-6.3|
+|python3-unittest-runner|||1.1.0-python-3.6|
+|dotnet-runner|||1.1.0-dotnet-1.1-sdk-msbuild|
+|rust-cargo-runner|||1.0.0-rust-1.15|
+|ruby-bundler-runner|||1.1.0-ruby-2.4|
