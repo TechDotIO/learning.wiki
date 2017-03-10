@@ -11,5 +11,5 @@ Please find below a list of runners available on the platform:
 |c-check-runner|A "Check" test runner for C courses using autoreconf/make and GCC for building.|GCC 6.3|1.1.0-gcc-6.3|
 |python3-unittest-runner|A Python runner using unittest for testing user code.|Python 3.6|1.1.0-python-3.6|
 |dotnet-runner|A .Net Core runner for C#/F# using MSTest/xUnit for testing user code.|.Net Core 1.1|1.1.0-dotnet-1.1-sdk-msbuild|
-|rust-cargo-runner|A Rust test runner using cargo for building the course and then running user code.|Rust 1.15|1.0.0-rust-1.15|
+|rust-cargo-runner|A Rust test runner using cargo for building the course as well as running user code.|Rust 1.15|1.0.0-rust-1.15|
 |ruby-bundler-runner|A Ruby test runner using bundler for installing dependencies.|Ruby 2.4|1.1.0-ruby-2.4|
